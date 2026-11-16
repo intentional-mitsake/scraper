@@ -11146,5 +11146,130 @@
         "num_removed": 0,
         "tot_changes": 2
     }
+},
+{"Date": "2026-11-16 04:44:39.807531"},
+{
+    "classics": {
+        "num_old": 26,
+        "num_new": 29,
+        "added": [
+            "Anne of Green Gables #2 Anne of Avonlea",
+            "Heroes",
+            "Troy"
+        ],
+        "removed": [],
+        "num_added": 3,
+        "num_removed": 0,
+        "tot_changes": 3
+    },
+    "fantasy": {
+        "num_old": 234,
+        "num_new": 243,
+        "added": [
+            "The Spook's Nightmare",
+            "Flashback (Keeper of the Lost Cities #7)",
+            "The Last Kids On Earth And The Skeleton Road",
+            "The Long Utopia",
+            "The Curse of the Mummy's Tomb",
+            "In The Afterlight",
+            "Defy Me",
+            "The Mysterious Benedict Society",
+            "Dark Calling",
+            "The Inadequate Heir"
+        ],
+        "removed": [
+            "The Last Command"
+        ],
+        "num_added": 10,
+        "num_removed": 1,
+        "tot_changes": 9
+    },
+    "science-fiction": {
+        "num_old": 85,
+        "num_new": 87,
+        "added": [
+            "In The Afterlight",
+            "Defy Me",
+            "The Long Utopia"
+        ],
+        "removed": [
+            "The Last Command"
+        ],
+        "num_added": 3,
+        "num_removed": 1,
+        "tot_changes": 2
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 424,
+        "num_new": 428,
+        "added": [
+            "Shadow in the North-B",
+            "End Game",
+            "The Mystery of Banshee Towers",
+            "Nothing Ventured",
+            "The Missing and the Dead",
+            "The Mystery of the Missing Man: Book 13",
+            "Scorpia Rising"
+        ],
+        "removed": [
+            "The Sweetheart Killer",
+            "Body Double",
+            "Deceit"
+        ],
+        "num_added": 7,
+        "num_removed": 3,
+        "tot_changes": 4
+    },
+    "historical-fiction": {
+        "num_old": 162,
+        "num_new": 161,
+        "added": [
+            "Anne of Green Gables #2 Anne of Avonlea",
+            "Troy"
+        ],
+        "removed": [
+            "Chance Encounters",
+            "Stolen Moments"
+        ],
+        "num_added": 2,
+        "num_removed": 2,
+        "tot_changes": -1
+    },
+    "contemporary": {
+        "num_old": 142,
+        "num_new": 145,
+        "added": [
+            "Second Chance Pass",
+            "Daisy Haites",
+            "Kill Switch",
+            "A Virgin River Christmas",
+            "Wish You Were Here",
+            "Whispering Rock",
+            "Virgin River"
+        ],
+        "removed": [
+            "The Right Move: Windy City Book 2",
+            "The Grooms Wore White",
+            "Deceit",
+            "Mile High"
+        ],
+        "num_added": 7,
+        "num_removed": 4,
+        "tot_changes": 3
+    },
+    "history": {
+        "num_old": 94,
+        "num_new": 95,
+        "added": [
+            "Heroes",
+            "Troy"
+        ],
+        "removed": [
+            "India"
+        ],
+        "num_added": 2,
+        "num_removed": 1,
+        "tot_changes": 1
+    }
 }
 ]
