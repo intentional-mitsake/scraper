@@ -11271,5 +11271,102 @@
         "num_removed": 1,
         "tot_changes": 1
     }
+},
+{"Date": "2026-11-19 05:53:44.726914"},
+{
+    "classics": {
+        "num_old": 29,
+        "num_new": 32,
+        "added": [
+            "The Hound of the Baskervilles",
+            "Little Women",
+            "Complete Fairy Tales"
+        ],
+        "removed": [],
+        "num_added": 3,
+        "num_removed": 0,
+        "tot_changes": 3
+    },
+    "fantasy": {
+        "num_old": 243,
+        "num_new": 247,
+        "added": [
+            "Summoner: The Novice",
+            "The One",
+            "Terminal",
+            "Complete Fairy Tales"
+        ],
+        "removed": [
+            "The Curse of the Mummy's Tomb"
+        ],
+        "num_added": 4,
+        "num_removed": 1,
+        "tot_changes": 4
+    },
+    "science-fiction": {
+        "num_old": 87,
+        "num_new": 88,
+        "added": [
+            "Human Remains"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 428,
+        "num_new": 434,
+        "added": [
+            "The Death Watcher",
+            "Into the Water",
+            "Terminal",
+            "Human Remains",
+            "The Hound of the Baskervilles",
+            "The Final Detail"
+        ],
+        "removed": [],
+        "num_added": 6,
+        "num_removed": 0,
+        "tot_changes": 6
+    },
+    "historical-fiction": {
+        "num_old": 161,
+        "num_new": 163,
+        "added": [
+            "Little Women",
+            "Hidden in Plain Sight"
+        ],
+        "removed": [],
+        "num_added": 2,
+        "num_removed": 0,
+        "tot_changes": 2
+    },
+    "contemporary": {
+        "num_old": 145,
+        "num_new": 147,
+        "added": [
+            "Dating Dr. Dil",
+            "Hidden in Plain Sight"
+        ],
+        "removed": [],
+        "num_added": 2,
+        "num_removed": 0,
+        "tot_changes": 2
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 94,
+        "added": [
+            "The Wicked Wit of Prince Philip"
+        ],
+        "removed": [
+            "Battles Map By Map",
+            "World War II Map by Map"
+        ],
+        "num_added": 1,
+        "num_removed": 2,
+        "tot_changes": -1
+    }
 }
 ]
