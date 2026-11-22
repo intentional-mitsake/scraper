@@ -11368,5 +11368,141 @@
         "num_removed": 2,
         "tot_changes": -1
     }
+},
+{"Date": "2026-11-22 05:03:18.694301"},
+{
+    "classics": {
+        "num_old": 32,
+        "num_new": 38,
+        "added": [
+            "The Sussex Downs Murder",
+            "Bats in the Belfry",
+            "Great Expectations",
+            "Foreign Bodies",
+            "Anne of Avonlea",
+            "A Tale of Two Cities",
+            "Murder at the Manor"
+        ],
+        "removed": [
+            "Little Women",
+            "Heroes"
+        ],
+        "num_added": 7,
+        "num_removed": 2,
+        "tot_changes": 6
+    },
+    "fantasy": {
+        "num_old": 247,
+        "num_new": 249,
+        "added": [
+            "Glint",
+            "Harry Potter and the Philosopher's Stone",
+            "Gold",
+            "The Crown",
+            "The Heir",
+            "Zom-B Mission Vol. 7",
+            "To Kill a Kingdom",
+            "The Book of Life",
+            "The Boy Who Grew Dragons",
+            "The Beatryce Prophecy"
+        ],
+        "removed": [
+            "Percy Jackson and the Last Olympian",
+            "Percy Jackson and the Lightning Thief",
+            "Percy Jackson and the Sea of Monsters",
+            "Ready Player Two",
+            "Imagine Me",
+            "The Enemy",
+            "Shadow Souls"
+        ],
+        "num_added": 10,
+        "num_removed": 7,
+        "tot_changes": 2
+    },
+    "science-fiction": {
+        "num_old": 88,
+        "num_new": 89,
+        "added": [
+            "The Crown",
+            "The Fear",
+            "Exposure"
+        ],
+        "removed": [
+            "The Wild Beyond",
+            "Ready Player Two"
+        ],
+        "num_added": 3,
+        "num_removed": 2,
+        "tot_changes": 1
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 434,
+        "num_new": 451,
+        "added": [
+            "These Names Make Clues",
+            "Portrait of a Murderer",
+            "The Santa Klaus Murder",
+            "The Sussex Downs Murder",
+            "Continental Crimes",
+            "Bats in the Belfry",
+            "Serpents in Eden: Countryside Crimes",
+            "Somebody at the Door",
+            "Guilty Creatures: A Menagerie of Mysteries",
+            "Seven Dead",
+            "Silent Nights: Christmas Mysteries",
+            "Weekend at Thrackley",
+            "Foreign Bodies",
+            "Murder at the Manor",
+            "Maisie Dobbs",
+            "Z Murders: Christmas Mysteries"
+        ],
+        "removed": [
+            "The Shape of Water"
+        ],
+        "num_added": 16,
+        "num_removed": 1,
+        "tot_changes": 17
+    },
+    "historical-fiction": {
+        "num_old": 163,
+        "num_new": 169,
+        "added": [
+            "City on Fire",
+            "A Daughter's Duty",
+            "Harlequin",
+            "Great Expectations",
+            "The Four Winds",
+            "Maisie Dobbs",
+            "A Tale of Two Cities"
+        ],
+        "removed": [
+            "Little Women"
+        ],
+        "num_added": 7,
+        "num_removed": 1,
+        "tot_changes": 6
+    },
+    "contemporary": {
+        "num_old": 147,
+        "num_new": 148,
+        "added": [
+            "A Daughter's Gift"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "history": {
+        "num_old": 94,
+        "num_new": 93,
+        "added": [],
+        "removed": [
+            "Heroes"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    }
 }
 ]
