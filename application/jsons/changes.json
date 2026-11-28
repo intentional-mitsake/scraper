@@ -11749,5 +11749,93 @@
         "num_removed": 1,
         "tot_changes": 3
     }
+},
+{"Date": "2026-11-28 06:17:43.997604"},
+{
+    "classics": {
+        "num_old": 36,
+        "num_new": 35,
+        "added": [],
+        "removed": [
+            "Murder at the Manor"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "fantasy": {
+        "num_old": 304,
+        "num_new": 301,
+        "added": [],
+        "removed": [
+            "To Kill a Kingdom",
+            "SPOOK'S STORIES: WITCH",
+            "The Waste lands"
+        ],
+        "num_added": 0,
+        "num_removed": 3,
+        "tot_changes": -3
+    },
+    "science-fiction": {
+        "num_old": 102,
+        "num_new": 101,
+        "added": [],
+        "removed": [
+            "The Waste lands"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 473,
+        "num_new": 465,
+        "added": [],
+        "removed": [
+            "The Black Ice",
+            "Murder at the Manor",
+            "Settling Scores: Sporting Mysteries",
+            "Blowback",
+            "Continental Crimes",
+            "Guilty Creatures: A Menagerie of Mysteries",
+            "Crooked House",
+            "Get Out of Town (Riverdale #2)"
+        ],
+        "num_added": 0,
+        "num_removed": 8,
+        "tot_changes": -8
+    },
+    "historical-fiction": {
+        "num_old": 181,
+        "num_new": 181,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "contemporary": {
+        "num_old": 178,
+        "num_new": 176,
+        "added": [],
+        "removed": [
+            "Get Out of Town (Riverdale #2)",
+            "The White Boy Shuffle"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "history": {
+        "num_old": 96,
+        "num_new": 95,
+        "added": [],
+        "removed": [
+            "Fallen Skies"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    }
 }
 ]
