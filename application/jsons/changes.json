@@ -11837,5 +11837,83 @@
         "num_removed": 1,
         "tot_changes": -1
     }
+},
+{"Date": "2026-11-30 06:22:00.226938"},
+{
+    "classics": {
+        "num_old": 35,
+        "num_new": 34,
+        "added": [],
+        "removed": [
+            "Much Ado about Nothing"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "fantasy": {
+        "num_old": 301,
+        "num_new": 297,
+        "added": [],
+        "removed": [
+            "Dark Age",
+            "City of Glass (The Mortal Instruments #3)",
+            "Harry Potter and the Philosopher's Stone"
+        ],
+        "num_added": 0,
+        "num_removed": 3,
+        "tot_changes": -4
+    },
+    "science-fiction": {
+        "num_old": 101,
+        "num_new": 100,
+        "added": [],
+        "removed": [
+            "Dark Age"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 465,
+        "num_new": 464,
+        "added": [],
+        "removed": [
+            "3rd Degree"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "historical-fiction": {
+        "num_old": 181,
+        "num_new": 181,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "contemporary": {
+        "num_old": 176,
+        "num_new": 175,
+        "added": [],
+        "removed": [
+            "The Reason Is You"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 95,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
