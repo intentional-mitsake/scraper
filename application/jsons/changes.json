@@ -11990,5 +11990,80 @@
         "num_removed": 0,
         "tot_changes": 0
     }
+},
+{"Date": "2026-12-01 14:15:48.630048"},
+{
+    "classics": {
+        "num_old": 35,
+        "num_new": 35,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "fantasy": {
+        "num_old": 294,
+        "num_new": 294,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 464,
+        "num_new": 463,
+        "added": [],
+        "removed": [
+            "A Legacy of Spies"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "historical-fiction": {
+        "num_old": 181,
+        "num_new": 177,
+        "added": [],
+        "removed": [
+            "A Daughter's Duty",
+            "The Dover Cafe On the Front Line",
+            "The Healing Stream",
+            "A Family Christmas"
+        ],
+        "num_added": 0,
+        "num_removed": 4,
+        "tot_changes": -4
+    },
+    "contemporary": {
+        "num_old": 173,
+        "num_new": 172,
+        "added": [],
+        "removed": [
+            "A Daughter's Gift"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 95,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
