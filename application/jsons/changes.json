@@ -11915,5 +11915,80 @@
         "num_removed": 0,
         "tot_changes": 0
     }
+},
+{"Date": "2026-12-01 03:27:44.616468"},
+{
+    "classics": {
+        "num_old": 34,
+        "num_new": 35,
+        "added": [
+            "Much Ado about Nothing"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "fantasy": {
+        "num_old": 297,
+        "num_new": 294,
+        "added": [],
+        "removed": [
+            "Esther the Kindness Fairy",
+            "Mariana The Goldilocks Fairy",
+            "Ruth the Red Riding Hood Fairy"
+        ],
+        "num_added": 0,
+        "num_removed": 3,
+        "tot_changes": -3
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 464,
+        "num_new": 464,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "historical-fiction": {
+        "num_old": 181,
+        "num_new": 181,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "contemporary": {
+        "num_old": 175,
+        "num_new": 173,
+        "added": [],
+        "removed": [
+            "Wish You Were Here",
+            "War of the Wardrobes (Two of a Kind Diaries #13)"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 95,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
