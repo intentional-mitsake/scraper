@@ -12065,5 +12065,78 @@
         "num_removed": 0,
         "tot_changes": 0
     }
+},
+{"Date": "2026-12-03 08:00:13.880096"},
+{
+    "classics": {
+        "num_old": 35,
+        "num_new": 35,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "fantasy": {
+        "num_old": 294,
+        "num_new": 293,
+        "added": [],
+        "removed": [
+            "The Unconsoled"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 463,
+        "num_new": 462,
+        "added": [],
+        "removed": [
+            "The Flight of the Eisenstein"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "historical-fiction": {
+        "num_old": 177,
+        "num_new": 177,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "contemporary": {
+        "num_old": 172,
+        "num_new": 170,
+        "added": [],
+        "removed": [
+            "The Unconsoled",
+            "Ugly Love"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 95,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
