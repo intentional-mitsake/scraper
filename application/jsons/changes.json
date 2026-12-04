@@ -12138,5 +12138,87 @@
         "num_removed": 0,
         "tot_changes": 0
     }
+},
+{"Date": "2026-12-04 12:56:23.951719"},
+{
+    "classics": {
+        "num_old": 35,
+        "num_new": 34,
+        "added": [],
+        "removed": [
+            "The Sussex Downs Murder"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "fantasy": {
+        "num_old": 293,
+        "num_new": 293,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 462,
+        "num_new": 456,
+        "added": [],
+        "removed": [
+            "A Darkness More Than Night (Harry Bosch Series)",
+            "The Sussex Downs Murder",
+            "Weekend at Thrackley",
+            "The Lake District Murder",
+            "The Last Coyote",
+            "The Santa Klaus Murder"
+        ],
+        "num_added": 0,
+        "num_removed": 6,
+        "tot_changes": -6
+    },
+    "historical-fiction": {
+        "num_old": 177,
+        "num_new": 179,
+        "added": [
+            "A Daughter's Duty",
+            "A Family Christmas"
+        ],
+        "removed": [],
+        "num_added": 2,
+        "num_removed": 0,
+        "tot_changes": 2
+    },
+    "contemporary": {
+        "num_old": 170,
+        "num_new": 171,
+        "added": [
+            "A Daughter's Gift"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "history": {
+        "num_old": 95,
+        "num_new": 94,
+        "added": [],
+        "removed": [
+            "Peaky Blinders: The Real Story"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    }
 }
 ]
