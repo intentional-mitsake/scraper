@@ -12220,5 +12220,83 @@
         "num_removed": 1,
         "tot_changes": -1
     }
+},
+{"Date": "2026-12-06 02:20:11.870931"},
+{
+    "classics": {
+        "num_old": 34,
+        "num_new": 33,
+        "added": [],
+        "removed": [
+            "The Hound of the Baskervilles"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "fantasy": {
+        "num_old": 293,
+        "num_new": 291,
+        "added": [],
+        "removed": [
+            "The Throne of Fire",
+            "The Book of Life"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 456,
+        "num_new": 452,
+        "added": [],
+        "removed": [
+            "What Comes Next",
+            "The Hound of the Baskervilles",
+            "The Mystery of the Missing Man: Book 13",
+            "Monsoon"
+        ],
+        "num_added": 0,
+        "num_removed": 4,
+        "tot_changes": -4
+    },
+    "historical-fiction": {
+        "num_old": 179,
+        "num_new": 178,
+        "added": [],
+        "removed": [
+            "Monsoon"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "contemporary": {
+        "num_old": 171,
+        "num_new": 171,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "history": {
+        "num_old": 94,
+        "num_new": 94,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
