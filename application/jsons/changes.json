@@ -12298,5 +12298,73 @@
         "num_removed": 0,
         "tot_changes": 0
     }
+},
+{"Date": "2026-12-07 06:12:30.364036"},
+{
+    "classics": {
+        "num_old": 33,
+        "num_new": 33,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "fantasy": {
+        "num_old": 291,
+        "num_new": 290,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": -1
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 452,
+        "num_new": 452,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "historical-fiction": {
+        "num_old": 178,
+        "num_new": 178,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "contemporary": {
+        "num_old": 171,
+        "num_new": 172,
+        "added": [
+            "The Accidental Further Adventures of the Hundred-Year-Old Man"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "history": {
+        "num_old": 94,
+        "num_new": 94,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    }
 }
 ]
