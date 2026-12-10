@@ -12537,5 +12537,123 @@
         "num_removed": 0,
         "tot_changes": 5
     }
+},
+{"Date": "2026-12-10 12:58:34.079268"},
+{
+    "classics": {
+        "num_old": 38,
+        "num_new": 38,
+        "added": [
+            "The Naked sun"
+        ],
+        "removed": [
+            "The Grapes of Wrath"
+        ],
+        "num_added": 1,
+        "num_removed": 1,
+        "tot_changes": 0
+    },
+    "fantasy": {
+        "num_old": 321,
+        "num_new": 336,
+        "added": [
+            "Winter",
+            "Sky the Blue Fairy",
+            "Assassin's Quest",
+            "Percy Jackson and the Sea of Monsters",
+            "Rainbow Magic: Heather the Violet Fairy",
+            "The Lunar Chronicles: Cinder",
+            "Izzy the Indigo Fairy",
+            "A Lion Among Men",
+            "Key of Valour"
+        ],
+        "removed": [
+            "Vampire Diaries",
+            "The Last Kids On Earth And The Skeleton Road"
+        ],
+        "num_added": 9,
+        "num_removed": 2,
+        "tot_changes": 15
+    },
+    "science-fiction": {
+        "num_old": 103,
+        "num_new": 109,
+        "added": [
+            "The Naked sun",
+            "Scarlet",
+            "The Lunar Chronicles: Cinder",
+            "A Lion Among Men",
+            "Aliens: Infiltrator"
+        ],
+        "removed": [],
+        "num_added": 5,
+        "num_removed": 0,
+        "tot_changes": 6
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 475,
+        "num_new": 487,
+        "added": [
+            "The Black Ice",
+            "The Flight of the Eisenstein",
+            "The Concrete Blonde",
+            "20th Victim: Three cities. Three bullets. Three murders",
+            "The Naked sun",
+            "The Narrows",
+            "Garden of Shadows",
+            "Never Say Die",
+            "The Crossing Places",
+            "22 Seconds"
+        ],
+        "removed": [
+            "The Mystery of the Strange Bundle",
+            "Murder After Christmas",
+            "The Maid's Secret"
+        ],
+        "num_added": 10,
+        "num_removed": 3,
+        "tot_changes": 12
+    },
+    "historical-fiction": {
+        "num_old": 191,
+        "num_new": 197,
+        "added": [
+            "Emperor's Axe",
+            "Smoke and Ashes",
+            "Moonlight Over Mayfair",
+            "A Precious Gift",
+            "A Necessary Evil"
+        ],
+        "removed": [
+            "The Grapes of Wrath"
+        ],
+        "num_added": 5,
+        "num_removed": 1,
+        "tot_changes": 6
+    },
+    "contemporary": {
+        "num_old": 178,
+        "num_new": 182,
+        "added": [
+            "Fangirl Down",
+            "The Devil's Advocate",
+            "This Girl"
+        ],
+        "removed": [],
+        "num_added": 3,
+        "num_removed": 0,
+        "tot_changes": 4
+    },
+    "history": {
+        "num_old": 99,
+        "num_new": 100,
+        "added": [
+            "The Audacity of Hope"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    }
 }
 ]
