@@ -12655,5 +12655,130 @@
         "num_removed": 0,
         "tot_changes": 1
     }
+},
+{"Date": "2026-12-13 11:40:42.575948"},
+{
+    "classics": {
+        "num_old": 38,
+        "num_new": 31,
+        "added": [],
+        "removed": [
+            "Great Expectations",
+            "Bats in the Belfry",
+            "The Progress of a Crime",
+            "Antidote to Venom",
+            "Complete Fairy Tales",
+            "A Tale of Two Cities"
+        ],
+        "num_added": 0,
+        "num_removed": 6,
+        "tot_changes": -7
+    },
+    "fantasy": {
+        "num_old": 336,
+        "num_new": 324,
+        "added": [
+            "Vampire Diaries"
+        ],
+        "removed": [
+            "City of Lost Souls",
+            "Assassin's Quest",
+            "Harry Potter and the Chamber of Secrets",
+            "The Lunar Chronicles: Cinder",
+            "The Slow Regard of Silent Things",
+            "Complete Fairy Tales",
+            "The Complete Guide to Middle-Earth",
+            "House of Sky and Breath",
+            "Furies Of Calderon: The Codex Alera",
+            "Wizard and Glass",
+            "Percy Jackson and the Last Olympian",
+            "The Shadow of the Wind"
+        ],
+        "num_added": 1,
+        "num_removed": 12,
+        "tot_changes": -12
+    },
+    "science-fiction": {
+        "num_old": 109,
+        "num_new": 107,
+        "added": [],
+        "removed": [
+            "The Lunar Chronicles: Cinder",
+            "Wizard and Glass"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 487,
+        "num_new": 476,
+        "added": [
+            "The Mystery of the Strange Bundle"
+        ],
+        "removed": [
+            "D\u00e9j\u00e0 Dead",
+            "Bats in the Belfry",
+            "Angels Flight",
+            "The Progress of a Crime",
+            "These Names Make Clues",
+            "Till Death Do Us Part",
+            "Antidote to Venom",
+            "Toxic",
+            "Serpents in Eden: Countryside Crimes",
+            "Murder Before Evensong",
+            "The Woman Who Walked in Sunshine"
+        ],
+        "num_added": 1,
+        "num_removed": 11,
+        "tot_changes": -11
+    },
+    "historical-fiction": {
+        "num_old": 197,
+        "num_new": 190,
+        "added": [],
+        "removed": [
+            "Great Expectations",
+            "Long island",
+            "The Fiery Cross",
+            "The Sun Sister: the Seven Sisters Book 6",
+            "A Daughter's Duty",
+            "A Tale of Two Cities",
+            "The Shadow of the Wind"
+        ],
+        "num_added": 0,
+        "num_removed": 7,
+        "tot_changes": -7
+    },
+    "contemporary": {
+        "num_old": 182,
+        "num_new": 176,
+        "added": [],
+        "removed": [
+            "Toxic",
+            "Fangirl Down",
+            "Caught Up",
+            "Play Along",
+            "By my side",
+            "The Lonely Hearts Lido Club"
+        ],
+        "num_added": 0,
+        "num_removed": 6,
+        "tot_changes": -6
+    },
+    "history": {
+        "num_old": 100,
+        "num_new": 96,
+        "added": [],
+        "removed": [
+            "The Audacity of Hope",
+            "The History of India",
+            "World War II Map by Map",
+            "Mission to Tashkent"
+        ],
+        "num_added": 0,
+        "num_removed": 4,
+        "tot_changes": -4
+    }
 }
 ]
