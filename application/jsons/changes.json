@@ -12780,5 +12780,92 @@
         "num_removed": 4,
         "tot_changes": -4
     }
+},
+{"Date": "2026-12-16 10:58:59.292426"},
+{
+    "classics": {
+        "num_old": 31,
+        "num_new": 32,
+        "added": [
+            "Spy Killer"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    },
+    "fantasy": {
+        "num_old": 324,
+        "num_new": 321,
+        "added": [],
+        "removed": [
+            "The Darkest Part of the Forest",
+            "The Bridge",
+            "The Enchantress of Florence"
+        ],
+        "num_added": 0,
+        "num_removed": 3,
+        "tot_changes": -3
+    },
+    "science-fiction": {
+        "num_old": 107,
+        "num_new": 106,
+        "added": [],
+        "removed": [
+            "The Bridge"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 476,
+        "num_new": 474,
+        "added": [],
+        "removed": [
+            "The Curator",
+            "Postmortem"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "historical-fiction": {
+        "num_old": 190,
+        "num_new": 187,
+        "added": [],
+        "removed": [
+            "The Enchantress of Florence",
+            "The Four Winds",
+            "One Perfect Family"
+        ],
+        "num_added": 0,
+        "num_removed": 3,
+        "tot_changes": -3
+    },
+    "contemporary": {
+        "num_old": 176,
+        "num_new": 174,
+        "added": [],
+        "removed": [
+            "This Girl",
+            "Drops of Being"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "history": {
+        "num_old": 96,
+        "num_new": 94,
+        "added": [],
+        "removed": [
+            "Battles Map By Map By Peter Snow & DK",
+            "The Etymologicon"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    }
 }
 ]
