@@ -12867,5 +12867,91 @@
         "num_removed": 2,
         "tot_changes": -2
     }
+},
+{"Date": "2026-12-19 03:51:19.353492"},
+{
+    "classics": {
+        "num_old": 32,
+        "num_new": 32,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "fantasy": {
+        "num_old": 321,
+        "num_new": 321,
+        "added": [
+            "The Darkest Part of the Forest"
+        ],
+        "removed": [
+            "Odyssey"
+        ],
+        "num_added": 1,
+        "num_removed": 1,
+        "tot_changes": 0
+    },
+    "science-fiction": {
+        "num_old": 106,
+        "num_new": 106,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 474,
+        "num_new": 474,
+        "added": [
+            "Postmortem",
+            "D\u00e9j\u00e0 Dead"
+        ],
+        "removed": [
+            "The Bourne Identity",
+            "Afraid"
+        ],
+        "num_added": 2,
+        "num_removed": 2,
+        "tot_changes": 0
+    },
+    "historical-fiction": {
+        "num_old": 187,
+        "num_new": 186,
+        "added": [],
+        "removed": [
+            "Odyssey"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "contemporary": {
+        "num_old": 174,
+        "num_new": 173,
+        "added": [],
+        "removed": [
+            "Twisted Hate"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "history": {
+        "num_old": 94,
+        "num_new": 92,
+        "added": [
+            "Mission to Tashkent"
+        ],
+        "removed": [
+            "Supernatural",
+            "Gandhi Father of a Nation",
+            "Odyssey"
+        ],
+        "num_added": 1,
+        "num_removed": 3,
+        "tot_changes": -2
+    }
 }
 ]
