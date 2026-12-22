@@ -12953,5 +12953,132 @@
         "num_removed": 3,
         "tot_changes": -2
     }
+},
+{"Date": "2026-12-22 05:32:36.586922"},
+{
+    "classics": {
+        "num_old": 32,
+        "num_new": 31,
+        "added": [],
+        "removed": [
+            "Anne of Green Gables, #8 Rilla of Ingleside"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "fantasy": {
+        "num_old": 321,
+        "num_new": 315,
+        "added": [
+            "The Bridge"
+        ],
+        "removed": [
+            "The Tale of Despereaux",
+            "A Game of Gods",
+            "A Princess of Roumania",
+            "World of Warcraft: The Dragonflight Codex",
+            "Birds of prey",
+            "The Long Cosmos"
+        ],
+        "num_added": 1,
+        "num_removed": 6,
+        "tot_changes": -6
+    },
+    "science-fiction": {
+        "num_old": 106,
+        "num_new": 100,
+        "added": [
+            "The Bridge"
+        ],
+        "removed": [
+            "Exposure",
+            "A Princess of Roumania",
+            "Trojan Odyssey",
+            "Mutation",
+            "The Last Theorem & Frederik Pohl",
+            "The Long Cosmos"
+        ],
+        "num_added": 1,
+        "num_removed": 6,
+        "tot_changes": -6
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 474,
+        "num_new": 453,
+        "added": [],
+        "removed": [
+            "F Is for Fugitive",
+            "Maisie Dobbs",
+            "Seizure",
+            "The Navigator",
+            "'H' is for Homicide",
+            "Black Summer",
+            "I Is for Innocent",
+            "Mutation",
+            "Black Wind",
+            "T Is for Trespass",
+            "generation loss",
+            "The Camel Club",
+            "Flood Tide",
+            "J is for Judgment",
+            "Trojan Odyssey",
+            "The Sixth Lamentation",
+            "Vital Signs",
+            "I is for Innocent",
+            "Sacred Games part 2"
+        ],
+        "num_added": 0,
+        "num_removed": 19,
+        "tot_changes": -21
+    },
+    "historical-fiction": {
+        "num_old": 186,
+        "num_new": 174,
+        "added": [],
+        "removed": [
+            "Black Wind",
+            "Assegai",
+            "New Boy",
+            "The Navigator",
+            "Maisie Dobbs",
+            "Alaska",
+            "Harlequin",
+            "Anne of Green Gables, #8 Rilla of Ingleside",
+            "Trojan Odyssey",
+            "Birds of prey",
+            "The Sixth Lamentation"
+        ],
+        "num_added": 0,
+        "num_removed": 11,
+        "tot_changes": -12
+    },
+    "contemporary": {
+        "num_old": 173,
+        "num_new": 170,
+        "added": [],
+        "removed": [
+            "Sacred Games part 2",
+            "The reluctant matchmaker"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -3
+    },
+    "history": {
+        "num_old": 92,
+        "num_new": 87,
+        "added": [],
+        "removed": [
+            "Wish Me Luck",
+            "Alaska",
+            "In the Shadow of the Sword",
+            "Life in a Rectangle",
+            "The Sixth Lamentation"
+        ],
+        "num_added": 0,
+        "num_removed": 5,
+        "tot_changes": -5
+    }
 }
 ]
