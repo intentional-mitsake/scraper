@@ -13080,5 +13080,94 @@
         "num_removed": 5,
         "tot_changes": -5
     }
+},
+{"Date": "2026-12-25 04:38:46.910520"},
+{
+    "classics": {
+        "num_old": 31,
+        "num_new": 29,
+        "added": [],
+        "removed": [
+            "Coot Club",
+            "The Second Jungle Book/Selected Short Stories(2 in 1)"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "fantasy": {
+        "num_old": 315,
+        "num_new": 304,
+        "added": [],
+        "removed": [
+            "Summoner: The Battlemage",
+            "Rainbow Magic: Heather the Violet Fairy",
+            "Flashback (Keeper of the Lost Cities #7)",
+            "Summoner: The Inquisition",
+            "Percy Jackson and the Sea of Monsters",
+            "Summoner: The Novice",
+            "Eragon",
+            "Legacy (Keeper of the Lost Cities #8)",
+            "Percy Jackson and the Lightning Thief"
+        ],
+        "num_added": 0,
+        "num_removed": 9,
+        "tot_changes": -11
+    },
+    "science-fiction": {
+        "num_old": 100,
+        "num_new": 100,
+        "added": [],
+        "removed": [],
+        "num_added": 0,
+        "num_removed": 0,
+        "tot_changes": 0
+    },
+    "mystery-thriller-and-suspense": {
+        "num_old": 453,
+        "num_new": 449,
+        "added": [],
+        "removed": [
+            "The Road to Gandolfo",
+            "Scorpia Rising"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -4
+    },
+    "historical-fiction": {
+        "num_old": 174,
+        "num_new": 172,
+        "added": [],
+        "removed": [
+            "Coot Club",
+            "Echoes"
+        ],
+        "num_added": 0,
+        "num_removed": 2,
+        "tot_changes": -2
+    },
+    "contemporary": {
+        "num_old": 170,
+        "num_new": 169,
+        "added": [],
+        "removed": [
+            "Mothers milk"
+        ],
+        "num_added": 0,
+        "num_removed": 1,
+        "tot_changes": -1
+    },
+    "history": {
+        "num_old": 87,
+        "num_new": 88,
+        "added": [
+            "The Etymologicon"
+        ],
+        "removed": [],
+        "num_added": 1,
+        "num_removed": 0,
+        "tot_changes": 1
+    }
 }
 ]
